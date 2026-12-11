@@ -1,0 +1,9 @@
+# Exact versions of every direct dependency, taken from the environment the test suite passed in
+# (Python 3.15.2; 1269 tests passed at commit 5f24b35). Re-run the suite before changing any pin.
+# The app (app.py, views/) imports streamlit, pandas, plotly. numpy and requests are used by the data pipeline
+# (src/) only; the running app makes no network request of its own.
+streamlit==1.68.0
+pandas==3.1.1
+plotly==7.2.0
+numpy==2.5.4
+requests==2.34.2

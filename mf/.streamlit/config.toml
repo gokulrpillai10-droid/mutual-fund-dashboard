@@ -1,0 +1,17 @@
+# Base UI theme. Colours mirror mf/theme.py (owner of the palette); tests/test_theme_ui.py checks they match.
+[theme]
+base = "light"
+primaryColor = "#1F4E79"
+backgroundColor = "#FAF9F6"
+secondaryBackgroundColor = "#F1EFEA"
+textColor = "#1A1A1A"
+borderColor = "#E6E4DF"
+linkColor = "#1F4E79"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+baseFontSize = 15
+baseRadius = "small"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#F1EFEA"
+primaryColor = "#1E6FD9"

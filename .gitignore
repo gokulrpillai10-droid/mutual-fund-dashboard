@@ -1,0 +1,20 @@
+# data and build output (the database is built locally from AMFI data; it is not part of this repository)
+*.db
+*.sqlite
+*.parquet
+mf/data/raw/
+mf/data/NAVAll.txt
+mf/out/
+
+# python / tools
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# local secrets (none are needed by this project)
+.env
+.streamlit/secrets.toml
+mf/.streamlit/secrets.toml

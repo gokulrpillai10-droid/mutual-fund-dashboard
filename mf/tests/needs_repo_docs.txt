@@ -1,0 +1,4 @@
+# Tests that read project notes which are NOT in this repository (.scratch/, docs/, CLAUDE.md). conftest.py skips them,
+# with a reason, whenever one of those files is missing. A line is a test file or one test node id.
+mf/tests/test_copy.py::test_checklist_banned_words_match_the_test_constant
+mf/tests/test_copy.py::test_tag_text_is_likely_overstated_and_upper_bound_appears_nowhere
